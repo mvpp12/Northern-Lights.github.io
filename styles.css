@@ -1,0 +1,57 @@
+/* Base typography */
+body { font-family: 'Poppins', 'Lato', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+.heading-main { letter-spacing: .2px; }
+.tagline { letter-spacing: .12em; }
+
+/* Aurora theme colors */
+:root {
+	--aurora-teal: #13bfa6;
+	--aurora-emerald: #14cba3;
+	--aurora-violet: #7a5cff;
+	--aurora-midnight: #0b1216;
+	--aurora-deep: #0f1a22;
+}
+
+/* Buttons */
+.btn-aurora { background: linear-gradient(135deg, var(--aurora-emerald), var(--aurora-violet)); color: #001419; border: none; }
+.btn-aurora:hover { filter: brightness(1.05); color: #001015; }
+.btn-outline-teal { color: var(--aurora-teal); border-color: var(--aurora-teal); }
+.btn-outline-teal:hover { background-color: var(--aurora-teal); color: #001419; }
+
+/* Glassy navbar */
+.glass-nav { background: rgba(10,15,20, .7) !important; backdrop-filter: saturate(120%) blur(10px); }
+
+/* Hero */
+.hero { margin-top: 56px; position: relative; }
+.hero-aurora {
+	background-image: url('Pictures/XHHWWGh.jpg');
+	background-size: cover; background-position: center; min-height: 92vh;
+}
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(3,10,15,.55), rgba(3,10,15,.75)); }
+
+/* Section gradients */
+.section-gradient { background: radial-gradient(1200px 500px at 0% 0%, rgba(26,255,196,.08), transparent), linear-gradient(180deg, #0e141a, #0a1015); }
+.section-gradient .shadow { box-shadow: 0 10px 30px rgba(0,0,0,.35) !important; }
+.footer-gradient { background: linear-gradient(180deg, #0a1015, #070b0f); }
+
+.text-aurora { background: linear-gradient(90deg, var(--aurora-emerald), var(--aurora-violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.text-white-contrast { color: #dbe7ee; }
+
+/* Cards and images */
+.fact-card { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+.gallery-img { transition: transform .5s ease, box-shadow .3s ease; }
+.gallery-img:hover { transform: scale(1.02); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+
+/* Hover brightness */
+.hover-bright:hover { color: #ffffff !important; }
+
+/* Reveal on scroll */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .8s ease, transform .8s ease; }
+.reveal-visible { opacity: 1; transform: none; }
+
+/* Gallery thumb cursor */
+.gallery-thumb { cursor: zoom-in; display: block; }
+
+/* Card hover (keep from before) */
+.card:hover { transform: translateY(-2px); transition: transform .2s ease; }
+
